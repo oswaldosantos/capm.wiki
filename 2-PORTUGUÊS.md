@@ -10,7 +10,7 @@ A versão actual oferece funções que permitem implementar o seguinte fluxo de 
 
 1. Selecção de unidades amostrais para desenhos amostrais (piloto/final) simples y complexos.
 2. Mapeamento de unidades primárias de amostragem a serem visitadas (deseños complexos).
-3. Cálculo do tamanho e composição para deseños amostrais complexos.
+3. Cálculo do tamanho e composição amostral (deseños complexos).
 4. Repetição dos passos 1 e 2 para a amostra final, se começou-se com uma amostra piloto.
 5. Estimação de características demográficas (totais, proporções, médias y razões).
 6. Construção de pirâmides populacionais, condicionadas pelo sexo, a idade e outra variável categórica como o estado reprodutivo.
