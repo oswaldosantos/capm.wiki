@@ -1,1 +1,5 @@
-Welcome to the capm wiki!
+Español
+
+Português
+
+English
