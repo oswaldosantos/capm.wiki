@@ -1,5 +1,0 @@
-Español
-
-Português
-
-English
