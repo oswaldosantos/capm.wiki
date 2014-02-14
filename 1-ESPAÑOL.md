@@ -10,7 +10,7 @@ La versión actual ofrece funciones que permiten implementar el siguiente flujo 
 
 1. Selección de unidades muestrales para diseños muestrales (piloto/final) simples y complejos.
 2. Mapeamiento de unidades primarias de muestreo a ser visitadas (diseños complejos).
-3. Cálculo del tamaño y composición para diseños muestrales complejos.
+3. Cálculo del tamaño y composición muestral (diseños complejos).
 4. Repetición de los pasos 1 y 2 para la muestra final, si se comenzó con una muestra piloto.
 5. Estimación de características demográficas (totales, proporciones, medias y razones).
 6. Construcción de pirámides poblacionales, condicionadas por el sexo, la edad y otra variable categórica como el estado reproductivo.
