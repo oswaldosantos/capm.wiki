@@ -19,4 +19,6 @@ La versión actual ofrece funciones que permiten implementar el siguiente flujo 
 
 Usted puede usar la función `install_github()` del paquete `devtools` para instalar la versión en desarrollo o esperar por una versión más estable en el repositorio oficial del [CRAN](http://cran.r-project.org/).
 
+Si usted encuentra algún error o tiene sugerencias para mejorar o incluir funcionalidad en el `capm`, será un placer saberlo. Por favor entre en contacto para conocer mejor sus necesidades.
+
 **Versión en desarrollo actual:** 0.2.3
