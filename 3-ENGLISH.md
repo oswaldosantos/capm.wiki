@@ -22,3 +22,8 @@ You can use `install_github()` function from `devtools` package to install the d
 If you find any error or have suggestions to improve or include functionality to `capm` I will glad to know it. Please get in touch so I can better understand your needs.
 
 **Current development version:** 0.2.3
+
+***
+[3.1 Quick guide](https://github.com/oswaldosantos/capm/wiki/3.1-Quick-guide)  
+[3.2 Functions](https://github.com/oswaldosantos/capm/wiki/3.2-Functions)  
+[3.3 Manual](https://github.com/oswaldosantos/capm/wiki/3.3-Manual)  
