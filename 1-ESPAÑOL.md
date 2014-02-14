@@ -23,6 +23,7 @@ Si usted encuentra algún error o tiene sugerencias para mejorar o incluir funci
 
 **Versión en desarrollo actual:** 0.2.3
 
+***
 [1.1 Guía rápida](https://github.com/oswaldosantos/capm/wiki/1.1-Gu%C3%ADa-r%C3%A1pida)  
 [1.2 Funciones](https://github.com/oswaldosantos/capm/wiki/1.2-Funciones)  
 [1.3 Manual](https://github.com/oswaldosantos/capm/wiki/1.3-Manual)  
