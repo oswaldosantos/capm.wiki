@@ -21,7 +21,7 @@ Usted puede usar la función `install_github()` del paquete `devtools` para inst
 
 Si usted encuentra algún error o tiene sugerencias para mejorar o incluir funcionalidad en el `capm`, será un placer saberlo. Por favor entre en contacto para conocer mejor sus necesidades.
 
-**Versión en desarrollo actual:** 0.2.3
+**Versión en desarrollo actual:** 0.2.4
 
 ***
 [1.1 Guía rápida](https://github.com/oswaldosantos/capm/wiki/1.1-Gu%C3%ADa-r%C3%A1pida)  
