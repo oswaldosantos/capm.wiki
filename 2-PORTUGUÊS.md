@@ -17,7 +17,7 @@ A versão actual oferece funções que permitem implementar o seguinte fluxo de 
 7. Avaliação dos efeitos produzidos por intervenções de manejo populacional, por meio de modelagem matemática.
 8. Priorização das intervenções de acordo com o efeito que produzem, por meio de análises de sensibilidade.
 
-Você pode usar a função `install_github()` do pacote `devtools` para instalar versão em desenvolvimento o esperar por uma versão mais estável no repositório oficial do [CRAN](http://cran.r-project.org/).
+Para instalar a versão em desenvolvimento, execute `install_github('capm', 'oswaldosantos')` no (idealmente) RStudio.
 
 Se você encontrar quaisquer erros ou tiver sugestões para melhorar ou incluir funcionalidade no `capm`, será um prazer sabé-lo. Por favor entre em contato para entender melhor suas necessidades.
 
