@@ -24,6 +24,6 @@ Se você encontrar quaisquer erros ou tiver sugestões para melhorar ou incluir 
 **Versão em desenvolvimento atual:** 0.2.5
 
 ***
-[2.1 Guia rápido](https://github.com/oswaldosantos/capm/wiki/2.1-Guia-rápid)  
+[2.1 Guia rápido](https://github.com/oswaldosantos/capm/wiki/2.1-Guia-rápido)  
 [2.2 Manual](https://github.com/oswaldosantos/capm/wiki/2.3-Manual)  
 [2.3 Funções](https://github.com/oswaldosantos/capm/wiki/2.2-Fun%C3%A7%C3%B5es)  
