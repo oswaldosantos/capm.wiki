@@ -25,5 +25,5 @@ If you find any error or have suggestions to improve or include functionality to
 
 ***
 [3.1 Quick guide](https://github.com/oswaldosantos/capm/wiki/3.1-Quick-guide)  
-[3.2 Book](https://github.com/oswaldosantos/capm/wiki/3.3-Manual)  
-[3.3 Functions](https://github.com/oswaldosantos/capm/wiki/3.2-Functions)  
+[3.2 Book](https://github.com/oswaldosantos/capm/wiki/3.2-Book)  
+[3.3 Functions](https://github.com/oswaldosantos/capm/wiki/3.3-Functions)  
