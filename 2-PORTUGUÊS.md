@@ -17,11 +17,15 @@ A versão actual oferece funções que permitem implementar o seguinte fluxo de 
 7. Avaliação dos efeitos produzidos por intervenções de manejo populacional, por meio de modelagem matemática.
 8. Priorização das intervenções de acordo com o efeito que produzem, por meio de análises de sensibilidade.
 
-Para instalar a versão em desenvolvimento, execute `install_github('capm', 'oswaldosantos')` no (idealmente) RStudio. O pacote `devtools` deve ser carregado previamente.
+Para instalar a versão inestável, execute `install_github('capm', 'oswaldosantos')` no (idealmente) RStudio. O pacote `devtools` deve ser carregado previamente.
+
+Para instalar a versão estável, execute `install.packages('capm')` na consola do R (idealmente no RStudio).
 
 Se você encontrar quaisquer erros ou tiver sugestões para melhorar ou incluir funcionalidade no `capm`, será um prazer sabé-lo. Por favor entre em contato para entender melhor suas necessidades.
 
-**Versão em desenvolvimento atual:** 0.2.5
+**Versão inestável atual:** 0.3.0
+
+**Versão estável atual:** 0.3
 
 ***
 [2.1 Guia rápido](https://github.com/oswaldosantos/capm/wiki/2.1-Guia-rápido)  
