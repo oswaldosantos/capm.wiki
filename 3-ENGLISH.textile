@@ -30,6 +30,7 @@ If you find any error or have suggestions to improve or include functionality to
 **Current stable version:** 0.3
 
 ***
+[Web page of the package](http://oswaldosantos.github.io/capm/)  
 [3.1 Quick guide](https://github.com/oswaldosantos/capm/wiki/3.1-Quick-guide)  
 [3.2 Book](https://github.com/oswaldosantos/capm/wiki/3.2-Book)  
 [3.3 Functions](https://github.com/oswaldosantos/capm/wiki/3.3-Functions)  
