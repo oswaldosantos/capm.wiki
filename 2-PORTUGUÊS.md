@@ -30,7 +30,7 @@ Se você encontrar quaisquer erros ou tiver sugestões para melhorar ou incluir 
 **Versão estável atual:** 0.3
 
 ***
-[Web page of the package](http://oswaldosantos.github.io/capm/)  
+[Página do pacote](http://oswaldosantos.github.io/capm/)  
 [2.1 Guia rápido](https://github.com/oswaldosantos/capm/wiki/2.1-Guia-rápido)  
 [2.2 Livro](https://github.com/oswaldosantos/capm/wiki/2.2-Livro)  
 [2.3 Funções](https://github.com/oswaldosantos/capm/wiki/2.3-Fun%C3%A7%C3%B5es)  
