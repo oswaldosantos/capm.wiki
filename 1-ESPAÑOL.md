@@ -4,7 +4,7 @@ capm
 `capm` es un paquete para [R](http://www.r-project.org/), un software de código abierto para computación estadística y gráfica.
 
 
-`capm` hace referencia a las siglas en inglés de **M**anejo **P**oblacional de **A**nimales de **C**ompañía (**C**ompanion **A**nimal **P**opulation **M**anagement). Es una iniciativa para guiar y automatizar análisis cuantitativos que dan soporte al manejo poblacional de animales de compañía.
+`capm` hace referencia a las siglas en inglés de Manejo Poblacional de Animales de Compañía (Companion Animal Population Management). Es una iniciativa para guiar y automatizar análisis cuantitativos que dan soporte al manejo poblacional de animales de compañía.
 
 La versión actual ofrece funciones que permiten implementar el siguiente flujo de trabajo:
 
