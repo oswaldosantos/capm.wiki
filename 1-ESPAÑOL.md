@@ -14,7 +14,7 @@ La versión actual ofrece funciones que permiten implementar el siguiente flujo 
 4. Repetición de los pasos 1 y 2 para la muestra final, si se comenzó con una muestra piloto.
 5. Estimación de características demográficas (totales, proporciones, medias y razones).
 6. Construcción de pirámides poblacionales, condicionadas por el sexo, la edad y otra variable categórica como el estado reproductivo.
-7. Evaluación de los efectos producidos por intervenciones de manejo poblaciónal, a través de modelaje matemático.
+7. Evaluación de los efectos producidos por intervenciones de manejo poblacional, a través de modelaje matemático.
 8. Priorización de las intervenciones de acuerdo con el efecto que producen, a través de análisis de sensibilidad.  
 
 El flujo de trabajo actual se enfoca en poblaciones de perros pero también sirve para poblaciones de gatos. Versiones futuras probablemente incluirán funciones enfocadas en particularidades de poblaciones de gatos.
