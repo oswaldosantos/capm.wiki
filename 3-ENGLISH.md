@@ -25,9 +25,9 @@ To install the stable version, run `install.packages('capm')` in the R (ideally 
 
 If you find any error or have suggestions to improve or include functionality to `capm` I will glad to know it. Please get in touch so I can better understand your needs.
 
-**Current unstable version:** 0.3.2  
+**Current unstable version:** 0.4.0   
 
-**Current stable version:** 0.3
+**Current stable version:** 0.4
 
 ***
 [Web page of the package](http://oswaldosantos.github.io/capm/)  
