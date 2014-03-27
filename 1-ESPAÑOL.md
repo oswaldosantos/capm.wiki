@@ -25,9 +25,9 @@ Para instalar la versión estable, ejecute `install.packages('capm')` en la cons
 
 Si usted encuentra algún error o tiene sugerencias para mejorar o incluir funcionalidad en el `capm`, será un placer saberlo. Por favor entre en contacto para conocer mejor sus necesidades.
 
-**Versión inestable actual:** 0.3.2
+**Versión inestable actual:** 0.4.0
 
-**Versión estable actual:** 0.3
+**Versión estable actual:** 0.4
 
 ***
 [Página del paquete](http://oswaldosantos.github.io/capm/)  
