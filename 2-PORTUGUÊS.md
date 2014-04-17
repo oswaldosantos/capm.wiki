@@ -19,15 +19,15 @@ A versão actual oferece funções que permitem implementar o seguinte fluxo de 
 
 O fluxo de trabalho atual foca-se principalmente nas populações de cães mas também serve para populações de gatos. Versões futuras provavelmente incluirão funções focadas em particularidades de populações de gatos.  
 
-Para instalar a versão inestável, execute `install_github('capm', 'oswaldosantos')` no (idealmente) RStudio. O pacote `devtools` deve ser carregado previamente.
+Para instalar a versão em desenvolvimento, execute `install_github('capm', 'oswaldosantos')` no (idealmente) RStudio. O pacote `devtools` deve ser carregado previamente.
 
-Para instalar a versão estável, execute `install.packages('capm')` na consola do R (idealmente no RStudio).
+Para instalar a versão de produção, execute `install.packages('capm')` na consola do R (idealmente no RStudio).
 
 Se você encontrar quaisquer erros ou tiver sugestões para melhorar ou incluir funcionalidade no `capm`, será um prazer sabé-lo. Por favor entre em contato para entender melhor suas necessidades.
 
-**Versão inestável atual:** 0.4.1
+**Versão em desenvolvimento atual:** 0.4.2
 
-**Versão estável atual:** 0.4
+**Versão de produção atual:** 0.4
 
 ***
 [Página do pacote](http://oswaldosantos.github.io/capm/)  
