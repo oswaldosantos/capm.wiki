@@ -25,9 +25,9 @@ To install the production version, run `install.packages('capm')` in the R (idea
 
 If you find any error or have suggestions to improve or include functionality to `capm` I will glad to know it. Please get in touch so I can better understand your needs.
 
-**Current development version:** 0.4.2   
+**Current development version:** 0.5 
 
-**Current production version:** 0.4
+**Current production version:** 0.5
 
 ***
 [Web page of the package](http://oswaldosantos.github.io/capm/)  
