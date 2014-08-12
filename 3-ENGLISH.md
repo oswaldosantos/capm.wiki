@@ -13,7 +13,7 @@ Current version offers functions that allow users to implement the following wor
 3. Calculation of sample size and composition (complex designs).
 4. Repetition of steps 1 and 2, for the final survey, if the workflow begun with a pilot survey.
 5. Estimation of demographic characteristics (totals, proportions, means and ratios).
-6. Construction of population pyramids, conditioned on sex, age and another categorical variable such as reproductive status.
+6. Building of population pyramids, conditioned on sex, age and another categorical variable such as reproductive status.
 7. Assessment of the effect produced by population management interventions, through mathematical modelling.
 8. Prioritize interventions according to the effect they produce, through sensitivity analysis.  
 
