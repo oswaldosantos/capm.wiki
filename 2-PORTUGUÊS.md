@@ -8,7 +8,7 @@ capm
 
 A versão actual oferece funções que permitem implementar o seguinte fluxo de trabalho:
 
-1. Selecção de unidades amostrais para desenhos amostrais (piloto/final) simples y complexos.
+1. Seleção de unidades amostrais para desenhos amostrais (piloto/final) simples y complexos.
 2. Mapeamento de unidades primárias de amostragem a serem visitadas (desenhos complexos).
 3. Cálculo do tamanho e composição amostral (desenhos complexos).
 4. Repetição dos passos 1 e 2 para a amostra final, se começou-se com uma amostra piloto.
