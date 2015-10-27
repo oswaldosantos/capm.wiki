@@ -25,9 +25,9 @@ Para instalar la versión de producción, ejecute `install.packages('capm')` en 
 
 Si usted encuentra algún error o tiene sugerencias para mejorar o incluir funcionalidad en el `capm`, será un placer saberlo. Por favor entre en contacto para conocer mejor sus necesidades.
 
-**Versión en desarrollo actual:** 0.5
+<!--**Versión en desarrollo actual:** 0.5-->
 
-**Versión de producción actual:** 0.5
+**Versión de producción actual:** 0.8.0
 
 ***
 [Página del paquete](http://oswaldosantos.github.io/capm/)  
