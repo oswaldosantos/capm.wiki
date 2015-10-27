@@ -14,7 +14,7 @@
 [12 **References**](#references)  
 [13 **Appendix**](#appendix)
 
-_**NOTE:** We are preparing peer-reviewed manuscripts. As they are sent for publication and published by the respective journals, we will adding content to the book._
+_**NOTE:** We are preparing peer-reviewed manuscripts. As they are sent for publication and published by the respective journals, we will add content to the book._
 
 # <a name='introduction'>1 Introduction</a>
 Under construction.  
