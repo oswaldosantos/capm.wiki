@@ -25,12 +25,6 @@ Para instalar la versión de producción, ejecute `install.packages('capm')` en 
 
 Si usted encuentra algún error o tiene sugerencias para mejorar o incluir funcionalidad en el `capm`, será un placer saberlo. Por favor entre en contacto para conocer mejor sus necesidades.
 
-<!--**Versión en desarrollo actual:** 0.5-->
-
-**Versión de producción actual:** 0.8.0
-
 ***
 [Página del paquete](http://oswaldosantos.github.io/capm/)  
 [Guía rápida](https://github.com/oswaldosantos/capm/wiki/1.1-Gu%C3%ADa-r%C3%A1pida)  
-<!--[1.2 Libro](https://github.com/oswaldosantos/capm/wiki/1.2-Libro)  
-[1.3 Funciones](https://github.com/oswaldosantos/capm/wiki/1.3-Funciones)-->  
